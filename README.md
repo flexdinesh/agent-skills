@@ -17,3 +17,4 @@ Skills are manual-invocation only, with one exception: `gh-create-pr` also auto-
 - `react-patterns` — write, audit, debug, and refactor React with deliberate state, composition, recovery, and performance
 - `repo-patterns` — audit, write, and conform repo boundaries, React ownership/composition/recovery, independent fixture runs, tooling, Docker images/Compose, data models, databases, REST contracts, CLI setup, manual stable CI releases, and automatic Go dev builds
 - `review-changes` — review local diffs for bugs and risks
+- `woodpecker-cli`: operate self-hosted Woodpecker CI from the terminal (multi-server contexts, deploys, pipelines, logs, lint/exec, repos, secrets, crons)
