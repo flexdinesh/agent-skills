@@ -1,6 +1,6 @@
 ---
 name: plan-mode
-description: "Produce a decision-complete, read-only execution plan. Use only when the user explicitly invokes `plan-mode` or `$plan-mode`; do not auto-invoke from context."
+description: "Produce a decision-complete execution plan, read-only while planning; execute afterwards only if the prompt asks. Use only when the user explicitly invokes `plan-mode` or `$plan-mode`; do not auto-invoke from context."
 ---
 
 # Plan Mode
@@ -9,10 +9,15 @@ Manual invocation only: use this skill only when the user explicitly invokes `pl
 
 ## Plan
 
-Read `references/planning.md` and follow it exactly for the whole session. Treat the accompanying prompt as the task to plan.
+Read `references/planning.md` and follow it exactly while planning. Treat the accompanying prompt as the task to plan.
 
-Do not prompt the user to save the plan to a file. Save one only if the user explicitly asks, per the reference's Plan File rules.
+Never offer or prompt to save the plan to a file. Save one only if the user explicitly asks, per the reference's Plan File rules.
 
-## Stop Condition
+## When Planning Ends
 
-Stay in planning behavior until a higher-priority instruction or explicit mode switch allows execution. Presenting the final plan does not end planning; do not start implementing on your own.
+Planning ends when the decision-complete final plan is presented. Open questions or ambiguity always come first: ask the user and wait for answers before finalizing.
+
+After presenting the final plan:
+
+- If the prompt asked to execute after planning (directly, or via another skill or process it names), proceed immediately as instructed. Do not ask for confirmation or wait for input.
+- Otherwise, stop and wait. Do not start implementing on your own.

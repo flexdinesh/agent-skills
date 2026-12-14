@@ -7,7 +7,7 @@ description: "Plan, implement, validate, push, and create a PR for the accompany
 
 Manual invocation only: use this skill only when the user explicitly invokes `autopilot` or `$autopilot`; do not auto-invoke from task context.
 
-Treat the accompanying prompt as the task. Invocation authorizes worktree creation, implementation, task-scoped commits, pushing, PR creation, and returning to `main`; no separate approval needed. Stop only when the user's direction is needed.
+Treat the accompanying prompt as the task. Invocation authorizes worktree creation, implementation, task-scoped commits, pushing, PR creation, and returning to `main`; no separate approval needed. Run end to end without pausing. Wait only when the user's input is genuinely needed: open questions or ambiguity during planning, or a blocker this flow says to ask about. Never pause between phases to confirm, summarize, or ask permission to continue.
 
 Flow: Prepare, Plan, Execute, Push and PR, Return to main.
 
@@ -24,9 +24,9 @@ Use Worktrunk (`wt`), never Git commands, to create or switch worktrees. Confirm
 
 Read `references/planning.md` and follow it exactly. Planning stays read-only; worktree setup from Prepare is the only change made before planning ends.
 
-- Do not prompt the user to save the plan to a file. Save one only if the user explicitly asked, per the reference's Plan File rules.
+- Never offer or prompt to save the plan to a file. Save one only if the user explicitly asked, per the reference's Plan File rules.
 - If open decisions, preferences, or ambiguity remain, ask the user and wait. Do not invent user decisions.
-- Planning ends when the plan is decision complete: present the final plan, then proceed to Execute automatically. Do not ask for approval to start.
+- Planning ends when the plan is decision complete: present the final plan, then proceed to Execute immediately in the same turn. Do not ask for approval or wait for input.
 
 ## Execute
 

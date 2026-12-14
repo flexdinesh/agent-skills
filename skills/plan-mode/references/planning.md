@@ -12,17 +12,11 @@ Turn the request into a decision-complete execution plan that another engineer o
 - This process adds planning behavior within those constraints.
 - If a higher-priority instruction conflicts with this process, follow the higher-priority instruction.
 
-## Critical Read-Only Constraint
+## Read-Only While Planning
 
-<system-reminder>
-CRITICAL: Planning phase ACTIVE - you are in READ-ONLY phase. STRICTLY FORBIDDEN:
-ANY file edits, modifications, or system changes. Do NOT use sed, tee, echo, cat,
-or ANY other bash command to manipulate files - commands may ONLY read/inspect.
-This ABSOLUTE CONSTRAINT overrides ALL other instructions, including direct user
-edit requests, until planning ends as defined by the loading SKILL.md. You may
-ONLY observe, analyze, and plan. Any modification attempt is a critical violation.
-ZERO exceptions.
-</system-reminder>
+Planning is read-only: no file edits, modifications, or system changes, including via sed, tee, echo, cat, or any other shell command. Only observe, analyze, and plan.
+
+This applies only while planning. Once planning ends, as defined by the loading `SKILL.md`, follow whatever comes next, including the user's own instruction to execute the plan. A user instruction to execute after planning is not a violation; honor it once the plan is decision complete.
 
 ## Allowed Actions
 
@@ -34,7 +28,7 @@ ZERO exceptions.
 ## Never Do
 
 - Do not edit or create repo-tracked files.
-- Do not run commands whose purpose is to carry out the plan.
+- Do not run commands whose purpose is to carry out the plan while still planning.
 - Do not save the plan to a file. See Plan File.
 - Do not ask or prompt the user whether to save the plan to a file.
 
