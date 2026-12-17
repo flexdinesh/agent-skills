@@ -13,7 +13,7 @@ Skills are manual-invocation only, with one exception: `gh-create-pr` also auto-
 - `execute-plan` — implement a planned set of changes, making writes and edits
 - `gh-create-pr` — push branch and create a GitHub PR with `gh` CLI (explicit or auto-invoked for PR work)
 - `go-architecture` — audit, design, and refactor Go around ownership, composition, semantic contracts, and boundary tests
-- `plan-mode` — produce a decision-complete plan, read-only
+- `plan-mode` - plan without making changes, then ask before executing unless execution was explicitly requested up front
 - `react-patterns` — write, audit, debug, and refactor React with deliberate state, composition, recovery, and performance
 - `repo-patterns` — audit, write, and conform repo boundaries, React ownership/composition/recovery, independent fixture runs, tooling, Docker images/Compose, data models, databases, REST contracts, CLI setup, manual stable CI releases, and automatic Go dev builds
 - `review-changes` — review local diffs for bugs and risks

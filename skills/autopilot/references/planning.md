@@ -16,7 +16,7 @@ Turn the request into a decision-complete execution plan that another engineer o
 
 Planning is read-only: no file edits, modifications, or system changes, including via sed, tee, echo, cat, or any other shell command. Only observe, analyze, and plan.
 
-This applies only while planning. Once planning ends, as defined by the loading `SKILL.md`, follow whatever comes next, including the user's own instruction to execute the plan. A user instruction to execute after planning is not a violation; honor it once the plan is decision complete.
+Completing the plan does not by itself authorize execution. Follow the loading `SKILL.md` to determine whether to stop or proceed.
 
 ## Allowed Actions
 
