@@ -15,7 +15,7 @@ Files in each group are exact, byte-identical copies. When changing any file in 
 | Group | Copies |
 | --- | --- |
 | Planning process | `skills/plan-mode/references/planning.md`, `skills/autopilot/references/planning.md` |
-| Execution process | `skills/execute-plan/references/execution.md`, `skills/autopilot/references/execution.md` |
+| Execution process | `skills/execute-plan/references/execution.md`, `skills/plan-mode/references/execution.md`, `skills/autopilot/references/execution.md` |
 
 Keep reference text skill-agnostic: refer to "the loading `SKILL.md`", never a specific skill. Put skill-specific behavior in that skill's `SKILL.md`.
 
@@ -25,5 +25,6 @@ Verify before committing:
 
 ```bash
 cmp skills/plan-mode/references/planning.md skills/autopilot/references/planning.md
+cmp skills/execute-plan/references/execution.md skills/plan-mode/references/execution.md
 cmp skills/execute-plan/references/execution.md skills/autopilot/references/execution.md
 ```
